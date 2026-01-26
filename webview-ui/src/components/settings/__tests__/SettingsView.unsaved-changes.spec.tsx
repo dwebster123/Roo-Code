@@ -199,7 +199,6 @@ describe("SettingsView - Unsaved Changes Detection", () => {
 		maxImageFileSize: 5,
 		maxTotalImageSize: 20,
 		terminalCompressProgressBar: false,
-		maxConcurrentFileReads: 5,
 		customCondensingPrompt: "",
 		customSupportPrompts: {},
 		profileThresholds: {},

@@ -194,7 +194,6 @@ describe("SettingsView - Change Detection Fix", () => {
 		maxImageFileSize: 5,
 		maxTotalImageSize: 20,
 		terminalCompressProgressBar: false,
-		maxConcurrentFileReads: 5,
 		customCondensingPrompt: "",
 		customSupportPrompts: {},
 		profileThresholds: {},
